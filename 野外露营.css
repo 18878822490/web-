@@ -1,0 +1,109 @@
+
+#back{
+    float: left;
+    text-decoration: none;
+    color: rgb(93, 105, 116);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,123,255,0.3);
+    cursor: pointer;
+    border-radius: 4px;
+    border: none;
+    font-size: 20px;
+}
+#back:hover{
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0, 123, 255, 0.4);
+}
+#back:active{
+    transform: scale(0.98);
+}
+.img{
+    width: 375px;
+    height: 600px;
+    position: relative;
+    object-fit: cover;
+    overflow: hidden;
+    padding-top: 50px;
+    margin-left: 3px;
+    border-radius: 10px;
+    float: left;
+}
+.img img{
+    animation:slideStay 8s infinite linear ;
+    z-index: 1;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.img .img1{
+    position: absolute;
+    width: 100%;
+    height: 600px;
+    animation-delay: 0s;
+} 
+.img .img2{
+    position: absolute;
+    width: 100%;
+    height: 600px;
+    animation-delay: 2s;
+    
+} 
+.img .img3{
+    position: absolute;
+    width: 100%;
+    height: 600px;
+    animation-delay: 4s;
+    
+} 
+.img .img4{
+    position: absolute;
+    width: 100%;
+    height: 600px;
+    animation-delay: 6s;
+} 
+@keyframes slideStay{
+    0%{transform: translateX(100%); opacity: 0;z-index: 1;}
+    1%{transform: translateX(0); opacity: 1; z-index: 10;}
+    32%{transform: translateX(0); opacity: 1;z-index: 10;}
+    33%{transform: translateX(-100%);opacity: 0;z-index: 1;}
+    100%{transform: translateX(-100%);opacity: 0;z-index: 1;}
+}
+.content1{
+    margin-top: 50px;
+    float: right;
+    width:750px ;
+    margin-right: 20px;
+    color: rgb(44, 167, 145);
+    height: 550px;
+    background-color: rgb(90, 64, 45);
+    border-radius: 9px;
+}
+.content1 h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-ser;
+    font-style: italic;
+    font-size: 38px;
+    width: 180px;
+    height: 50px;
+    margin: 0 auto;
+    text-align: center;
+    border-style: double;
+    border-width: 3px;
+    border-color: rgb(120, 145, 213);
+    box-shadow: rgb(81, 135, 137);
+}
+.content1 p{
+    text-indent: 2em;
+    width: 710px;
+    height: 120px;
+    margin: 0 auto;
+    line-height: 1.8em;
+}
+.content1 ul{
+    margin-left: 40px;
+}
+.content1 li{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    width: 400px;
+    height: 50px;
+}

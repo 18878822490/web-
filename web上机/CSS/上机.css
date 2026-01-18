@@ -1,0 +1,863 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    margin-right: 1em;
+}
+body{
+    font: 12px/1.5 "微软雅黑","Microsoft Yahei";
+    margin-top: 86px;
+}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 1240px;
+    height: 86px;
+    margin: 0 auto;
+    background-image: url(../img/hd-bg1.png);
+    background-size: cover;
+    z-index: 9999;
+    transition: transform 0.3s ease-in-out;
+}
+.header .sogo{
+    /* 置于 header 右侧并在垂直方向居中 */
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 60px;
+    height: 86px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+}
+.header .top-menu{
+    width: 80%;
+    height: 28px;
+    margin: 0 auto;
+     overflow: hidden;
+   
+}
+.header .top-menu-l{
+    float: left;
+    padding-top: 10px;
+}
+.header .top-menu-r{
+    float: right;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: row;
+    
+}
+.header .top-menu a{
+    color: #fff;
+    padding: 0 4px;
+}
+.header .top-menu a:hover{
+    opacity: .8;
+}
+.header .logo{
+    position: absolute;
+    left: 39%;
+    top: -1px;
+    transform: translateX(50);
+    width: 270px;
+    z-index: 9999;
+}
+.header .logo img{
+    height: 185px;
+}
+
+.header .menu{
+    width: 80%;
+    height: 28px;
+    margin: 0 auto;
+    font-size: 16px;
+    overflow: hidden;
+}
+.header .menu li{
+    display: inline-block;
+    margin-right: 1em;
+    color: #fff;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: border-bottom-color 0.3s ease;
+}
+.header .menu li:hover{
+    border-bottom-color: rgb(94, 194, 217);
+}
+.header .menu-l{
+    float: left;
+    margin-left:-2px ;
+}
+.header .menu-r{
+    float: right;
+    margin-right: -4px;
+}
+.header.hide{
+    transform: translateY(-50%);
+    opacity: 0;
+}
+.banner{
+    width: 1235px;
+    height: 390px;
+    margin: 0 auto;
+    background-image: url(../img/banl2.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+}
+.banner .txt{
+    width: 1235px;
+    height: 110px;
+    position: absolute;
+    top: 200px;
+    left: 0;
+}
+.banner .zd{
+    width: 1235px;
+    height: 66px;
+    background-image: url(../img/bgq1.png);
+    background-size: cover;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+.banner .txt .wrap{
+    width: 1135px;
+    height: 66px;
+    margin: 0 auto;
+   
+}
+.banner .txt .title{
+    font-size: 32px;
+    color: #fff;
+    font-weight: 400;
+    line-height: 1.5em;
+    margin-top: 6px;
+    text-shadow: rgba(6, 0, 1, .5) 0 2px 5px;
+}
+
+.banner .crump{
+    font-size: 14px;
+    line-height: 1.5em;
+    color: #fff;
+    text-shadow: rgba(6, 0, 1, .2) 0 5px 5px;
+}
+.banner .crump a{
+    color: #fff;
+    text-shadow: rgba(6, 0, 1, .2) 0 5px 5px;
+    margin-right: 10px;
+}
+
+.banner ul{
+    text-align: right;
+}
+.banner ul li{
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 30px;
+}
+.banner ul li a{
+    font-size: 16px;
+    display: block;
+    color: #fff;
+}
+.banner ul li:last-child{
+    margin-right: 0;
+}
+.banner ul li a:hover{
+    color: #FFF0B4;
+}
+.content{
+    width: 1215px;
+    margin: 0 auto;
+    height: auto;
+}
+.content .part-1{
+    width: 1115px;
+    height: 632px;
+    margin:10px auto;
+}
+.content .part-1 .img{
+    width:1115px;
+    height: 410px;
+    position: relative;
+}
+.content .part-1 .left{
+    width: 540px;
+    height: 388.5px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding-top:14px;
+}
+.content .part-1 .right{
+    width: 575px;
+    height: 300px;
+    background-color: #006ccc;
+    background-image: url(../img/imgl4.png);
+    background-repeat: no-repeat;
+    background-position: bottom left -80px;
+    position: relative;
+    margin-left: 535px;
+    padding: 50px 20px 53px;
+}
+.content .part-1 .right::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 34px;
+    height: 30px;
+    background: url(../img/iconl9.png) center center no-repeat;
+    background-size: cover;
+}
+.content .part-1 .title{
+    color: #fff;
+    font-size: 27px;
+    line-height: 1.5em;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 45px;
+}
+.content .part-1 li{
+    font-size: 14px;
+    display: block;
+    color: #fff;
+    line-height: 3em;
+    padding-left: 24px;
+}
+.content .part-1 .tips{
+    text-align:right;
+}
+.content .part-1 .tips a{
+    color: #b6d9ff;
+}
+.content .part-1 .left img{
+   width: 100%;
+}
+.content .part-1 .txt{
+    font-size: 14px;
+    line-height: 1.8em;
+    text-indent: 2em;
+}
+
+.content .part-2{
+    width: 1225px;
+    height: 633px;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+    background-color: rgb(247, 250, 253);
+    display: flex;
+    justify-content: center;
+}
+.content .part-2 .wp{
+    width: auto;
+    width: 1175px;
+    height: 613px;
+}
+.content .part-2 .survey{
+    display: flex;
+    flex-direction: row;
+    width: 1175px;
+    height: 492px;
+}
+.content .part-2 .survey .left{
+    flex: 1;
+    height: 353px;
+    max-width: 805px;
+}
+.content .part-2 .survey .text{
+    width: 805px;
+    height: 50.5px;
+}
+.content .part-2 .survey .text p{
+    font-size: 14px;
+    line-height: 1.8em;
+    color: #333;
+    display: block;
+    padding-left: 30px;
+}
+.content .part-2 .survey .left .gp{
+    display: flex;
+    flex-direction: column;
+    width: 805px;
+    height: 263px;
+}
+.content .part-2 .survey .left .list{
+    display: flex;
+    flex-direction: row;
+    width: 805px;
+    height: 262.5px;
+}
+.content .part-2 .survey li{
+    width: 260px;
+    height: 82.5px;
+    padding:0 25px;
+    margin-bottom: 5px;
+    margin-right: -15px;
+}
+.con{
+    padding-top: 10px;
+    position: relative;
+    width: 237px;
+    height: 42.5px;
+}
+.con::after {
+    content: "";
+    position: absolute;
+    top: 100% ;
+    right: 0;
+    transform: translateY(-50%);
+    width: 1px;
+    height: 100px;
+    border-left: 1px dashed #ccc;
+}
+.num{
+    font-size: 16px;
+    display: block;
+    line-height: 1.5em;
+    margin-bottom: 6px;
+    color: #0252a9;
+}
+.num em{
+    font-size: 28px;
+    line-height: 1.5em;
+    font-weight: 400;
+    font-style: normal;
+}
+.desc{
+    font-size: 14px;
+    color: #333;
+    line-height: 1.75em;
+    max-height: 5.25em;
+    overflow: hidden;
+}
+.content .part-2 .survey .right{
+    flex: 1;
+    min-width: 300px;
+    height: 520px;
+    margin-top: -28px;
+}
+.content .part-2 .survey .right .pic {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+.content .part-2 .survey .right img{
+    width: 360px;
+    height: 525px;
+}
+.content .part-2 .m-txtl{
+    margin-top: 40px;
+    font-size: 14px;
+    line-height: 1.8em;
+    color: #333;
+    overflow: hidden;
+    text-indent: 2em;
+}
+.content .part-3{
+     width: 1225px;
+    height: 400.5px;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+    background-color: rgb(247, 250, 253);
+    display: flex;
+    justify-content: center;
+}
+.content .part-3 .survey{
+    width: 1175px;
+    height: 380.5px;
+    display: flex;
+    flex-direction: row;
+}
+.content .part-3 .survey .left{
+    width: 288px;
+    height: 400.5px;
+    padding-top: 14px;
+    overflow: hidden;
+    background-color: #0252a9;
+
+}
+.content .part-3 .survey .left .pic{
+    position: relative;
+    width: 280px;
+    height: 390.5px;
+}
+.content .part-3 .survey .left img{
+    width: 100%;
+    height: auto;
+}
+.content .part-3 .survey .left .txt{
+    position: absolute;
+    top: 50px;
+    left: 0;
+    right: 0;
+    padding: 0 4px 0 31px;
+    overflow: hidden;
+}
+.content .part-3 .survey .left .txt span{
+    display: block;
+    font-size: 20px;
+    color: #fff;
+    line-height: 2.4em;
+    margin-bottom: 8px;
+    overflow: hidden;
+}
+.content .part-3 .survey .left .txt h3{
+    display: block;
+    font-size: 24px;
+    color: #fff;
+    line-height: 1.8em;
+    font-weight: 400;
+    padding-left: 13px;
+    overflow: hidden;
+}
+.content .part-3 .survey .left .txt h3 em{
+    display: inline-block;
+    font-size: 45px;
+    display: inline-block;
+    vertical-align: bottom;
+    line-height: 1.17em;
+    font-weight: 400;
+    font-style: normal;
+}
+.content .part-3 .survey .left .txt h3.t2{
+    margin-top: -27px;
+    margin-left: 34px;
+    font-size: 24px;
+    color: #fff;
+    line-height: 1.8em;
+    font-weight: 400;
+    padding-left: 10px;
+    overflow: hidden;
+}
+.content .part-3 .survey .left .txt h3.t2 em.e1{
+    font-size: 36px;
+    display: inline-block;
+    vertical-align: bottom;
+    font-weight: 400;
+    font-style: normal;
+}
+.content .part-3 .survey .left .txt h3.t2 em{
+   display: inline-block;
+    vertical-align: bottom;
+    line-height: 1.17em;
+}
+.content .part-3 .survey .right{
+    display: flex;
+    flex-direction: column;
+    width: 912px;
+    height: 195px;
+}
+.content .part-3 .survey .right .list{
+    display: flex;
+    flex-direction: row;
+    width: 865px;
+    height: 165.5px;
+}
+.content .part-3 .survey .right .list li{
+    width: 280px;
+    height: 72.5px;
+    margin-bottom: 10px;
+    padding: 0 10px;
+}
+/* 隐藏每个 li 中最后一个 .con 的伪元素（每个 li 最后一个 .con 本身就是 .con）*/
+.content .part-3 .survey .right .list li:last-child .con::after {
+  display: none;
+}
+.content .part-4{
+    width: 1180px;
+    height: 334px;
+    margin-bottom: 30px;
+}
+.content .part-4 .wp{
+    width: 1180px;
+    height: 334px;
+    margin: 0 auto;
+    margin-left: 25px;
+}
+.content .part-4  h3{
+    width: 1100px;
+    height: 30px;
+    font-size: 18px;
+    color: #000;
+    line-height: 1.5em;
+    overflow: hidden;
+    font-weight: 400;
+}
+.content .part-4 ul{
+    display: flex;
+    flex-direction: row;
+    width: 1200px;
+    height: 141px;
+    margin: 20px -10px;
+}
+.content .part-4 ul li{
+    width: 25%;
+    height: 141px;
+}
+.content .part-4 ul li .gl{
+    background-color: #f8b62c;
+    margin: 0 10px;
+    padding-top: 30px;
+    padding-left: 20px;
+    height: 121px;
+    color: #fff;
+}
+.content .part-4 ul li .gl2{
+    background-color:#0ba299;
+    margin: 0 10px;
+    padding-top: 30px;
+    padding-left: 20px;
+    height: 121px;
+    color: #fff;
+    
+}
+.content .part-4 ul li .gl3{
+    background-color: #0062ac;
+    margin: 0 10px;
+    padding-top: 30px;
+    padding-left: 20px;
+    height: 121px;
+    color: #fff;
+    
+}
+.content .part-4 ul li .gl4{
+    background-color: #24a9e6;
+    margin: 0 10px;
+    padding-top: 30px;
+    padding-left: 20px;
+    height: 121px;
+    color: #fff;
+    
+}
+.content .part-4 ul li h3{
+    font-size: 27px;
+    line-height: 1.0566em;
+    font-weight: 400;
+    margin-left: -0px;
+    color: #fff;
+    width: 260px;
+}
+.content .part-4 ul li .desc{
+    font-size: 16px;
+    line-height: 3.4;
+    height: 6.8em;
+    overflow: hidden;
+    color: #fff;
+    
+}
+.content .part-4 .tit{
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 1.8em;
+    color: #333;
+    
+}
+.content .part-4 .tit p{
+    text-indent: 2em;
+    margin-top: 30px;
+}
+.content .part-5{
+    background-color: rgb(247, 250, 253);
+    padding: 30px 0;
+    margin-bottom: 0px;
+    width: 1180px;
+    height: 92px;
+}
+.content .part-5 .wp{
+    margin: 0 30px;
+}
+.content .part-5 h3{
+    height: 27px;
+    font-size: 18px;
+    color: #000;
+    line-height: 1.5em;
+    overflow: hidden;
+    font-weight: 400;
+}
+.content .part-5 p{
+    font-size: 14px;
+    text-indent: 2em;
+    color: #333;
+    line-height: 1.8em;
+    margin-top: 15px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+.content .part-6{
+    width: 1220px;
+    height: 668.5px;
+    margin:30px 0;
+}
+.content .part-6 .wp{
+    margin: 0 30px;
+}
+.content .part-6 .wp ul{
+    display: flex;
+    flex-direction: row;
+    height: 326px;
+    margin-bottom: 20px;
+}
+.content .part-6 .wp ul .li1{
+    position: relative;
+    height: 195px;
+    width: 280px;
+    padding-top: 160px;
+}
+.content .part-6 .wp ul .li1 img{
+    position: absolute;
+    width: 280px;
+    height: 185px;
+    top: 186px;
+    left: -5px;
+}
+.content .part-6 .wp ul .li2{
+    height: 346px;
+    width: 290px;
+    display: flex;
+    flex-direction: column;
+}
+.content .part-6 .wp ul .li3{
+    height: 167.5px;
+    width: 250px;
+    padding-top: 119px;
+}
+.content .part-6 .wp ul .li3 img{
+    width: 100%;
+    height: auto;
+}
+.content .part-6 .wp ul .li4{
+    height: 225px;
+    width: 350px;
+    padding-top: 94px;
+}
+.content .part-6 .wp ul .li4 img{
+    width: 360px;
+    height: 225px;
+}
+.content .part-6 .wp .text{
+    height: 302.3px;
+    width: 1175px;
+    margin-top: 80px;
+    font-size: 14px;
+    line-height: 1.8em;
+    color: #333;
+    text-indent: 2em;
+}
+.footer{
+    width: 1240px;
+    height: 245px;
+    margin: 0 auto;
+    background: url(../img/fd-bg1.png) center center no-repeat;
+    background-size: cover;
+    clear: both;
+}
+.footer .fd-con{
+    width: 1180px;
+    height: 200px;
+    margin: 0 auto;
+}
+.footer .fd-con .fd-link{
+    margin: 0 30px;
+}
+.footer .fd-con .fd-link{
+    margin-bottom: 20px;
+    text-align: center;
+    border-bottom: 1px solid #3d69a4;
+    position: relative;
+}
+.footer .fd-con .fd-link dl{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 0 33px;
+}
+dl dt{
+    padding: 10px 0;
+    font-size: 16px;
+    color: #fff;
+    line-height: 30px;
+    cursor: pointer;
+    position: relative;
+    margin-right: 5em;
+}
+dt em{
+    display: inline-block;
+    vertical-align: middle;
+    width: 20px;
+    height: 20px;
+    margin-top: -2px;
+    margin-right: 10px;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-weight: 400;
+    font-style: normal;
+}
+dt i{
+    display: inline-block;
+    vertical-align: middle;
+    width: 20px;
+    height: 20px;
+    background: url(../img/i-down.png) center center no-repeat;
+    background-size: cover;
+    margin-left: 5px;
+    margin-top: -2px;
+}
+dt i{
+    /* 平滑过渡，transform-origin 保证围绕中心旋转 */
+    transition: transform 0.25s ease;
+    transform-origin: center;
+}
+/* 鼠标悬停 i 本身或悬停所在 dt 都触发旋转 */
+dt i:hover,
+dt:hover i{
+    transform: rotate(180deg);
+}
+.footer .add{
+    padding-bottom: 20px;
+    width: 1180px;
+    height: 98px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+}
+.footer .add .logo{
+   width: 250px;
+   height: 98px;
+}
+.footer .add .logo img{
+    width: 250px;
+    height: auto;
+}
+.footer .add .text{
+    width: 500px;
+    height: 98px;
+    font-size: 14px;
+    color: #deebf8;
+    line-height: 1.8em;
+    padding-left: 50px;
+    margin-top: 20px;
+}
+.footer .add .text p{
+    margin: 10px 0;
+}
+.footer .add .text p span{
+    margin-right: 1em;
+}
+.footer .add .link{
+    margin-top: 20px;
+    width: 207px;
+    height: 49px;
+    padding-left: 150px;
+}
+.footer .add .link a{
+    margin-right: 10px;
+}
+.footer .copy{
+    padding:10px 0;
+    text-align: center;
+    background-color: #002e61;
+    font-size: 14px;
+    color: #80a0c2;
+    line-height: 1.5em;
+    height: 30px;
+}
+.footer .wp{
+    margin: 0 30px;
+}
+.footer .copy .wp img{
+    width: 20px;
+    vertical-align: bottom;
+    margin-right: 5px;
+    height: 22px;
+}
+.footer .copy .wp a{
+    text-decoration: none;
+    color: #80a0c2;
+}
+.go-up{
+    width: 48px;
+    height: 59px;
+    right: 4px;
+    position: fixed;
+    background: url(../img/i-q5.png),center center,no-repeat;
+    background-size: cover;
+    bottom: 43px;
+    z-index: 99;
+    cursor: pointer;
+}
+.floor-nav{
+    width:130px;
+    height: 248px;
+    position: fixed;
+    top: 50%;
+    margin-top: -93px;
+    right: 0;
+    transform: translateX(80px);
+    transition: transform 0.3s ease;
+
+}
+.floor-nav:hover{
+    transform: translateX(0);
+}
+.floor-nav ul{
+    list-style: none;
+    
+    width: 80px;
+    height: 240px;
+    margin-left: auto;
+    border-radius: 5px;
+}
+.floor-nav ul li{
+    width: 80px;
+    height: 30px;
+    font-size: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #41a8e7;
+    line-height: 30px;
+    text-align: center;
+    cursor: pointer;
+    display: block;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(62, 59, 59, 0.3);
+}
+.point{
+    width: 50px;
+    height: 25px;
+    color: #41a8e7;
+    font-size: 14px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    position: absolute;
+    top: 45%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    border-radius: 5px;
+    cursor: pointer;
+}
+.point:hover{
+    scale: 1.05;
+}
+.floor-nav ul li:hover{
+    color: rgba(242, 6, 53, 0.8);
+    scale: 1.05;
+    box-shadow: 0 0 15px rgba(62, 59, 59, 0.3);
+    transform: translateX(-10px);
+    behavior: smooth;
+}

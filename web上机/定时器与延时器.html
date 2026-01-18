@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h2 id="info">0</h2>
+        <button id="start">开始</button>
+        <button id="stop">结束</button>
+    </div>
+    <script>
+        //定时器 每隔一定时间执行一次
+        var elInfo=document.getElementById('info');
+        var i=0;
+        var timer=null;
+        var elStart=document.getElementById('start');
+        var elStop=document.getElementById('stop');
+
+        elStart.addEventListener('click',function(){
+            timer=setInterval(function(){
+                i++;
+                elInfo.innerText=i;
+            },500);},false);
+        elStop.addEventListener('click',function(){
+            i=0;
+            elInfo.innerText=i;
+            clearInterval(timer);},false);
+
+             //延时器 一定时间后执行一次且仅执行一次
+        var timer=setTimeout(function(){
+            console.log('hello');
+        },1000);
+        clearTimeout(timer); //取消延时器
+    </script>
+    
+</body>
+</html>

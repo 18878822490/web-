@@ -1,0 +1,72 @@
+*{
+  margin: 0;
+  padding:0;
+
+}
+header{
+  width: 1235px;
+  height: 100px;
+  margin: 0 auto;
+}
+.content{
+  width: 1235px;
+  height: 430px;
+  margin: 20px auto;
+}
+footer{
+  width: 1235px;
+  height: 80px;
+  margin: 20px auto;
+  background-color: rgb(37, 36, 36);
+}
+.logo{
+  float :left;
+  background-color: #2a459d;
+  width: 200px;
+  height: 100px;
+
+}
+.login{
+  float: right;
+  width: 200px;
+  height: 30px;
+  background-color:#2a459d;
+}
+nav{
+  float: right;
+  width: 1030px;
+  height: 50px;
+  margin-top: 20px;
+  background-color: #e0c2c2;
+}
+.content .ad{
+  float: left;
+  width: 250px;
+  height: 400px;
+  background-color: #957208;
+
+}
+.content .main{
+  float: right;
+  width: 950px;
+  height: 400px;
+}
+.content .main .product{
+  float:left;
+  width: 950px;
+  height: 300px;
+  background-color: #928e08;
+}
+.content .main .product .pics{
+  float:left;
+  width: 915px;
+  height: 100px;
+}
+.content .main .product .pics li{
+  float: left;
+  display: flex;
+  flex-direction: row;
+  width: 225px;
+  height: 100px;
+  background-color: #bca109;
+}

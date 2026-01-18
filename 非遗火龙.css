@@ -1,0 +1,92 @@
+.imgm{
+    width: 375px;
+    height: 500px;
+    position: relative;
+    object-fit: cover;
+    overflow: hidden;
+    padding-top: 50px;
+    margin-left: 3px;
+    border-radius: 10px;
+    float: left;
+}
+.imgm img{
+    animation:slideStay 8s infinite linear ;
+    z-index: 1;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.imgm .img1{
+    position: absolute;
+    width: 100%;
+    height: 600px;
+    animation-delay: 0s;
+} 
+.imgm .img2{
+    position: absolute;
+    width: 100%;
+    height: 600px;
+    animation-delay: 2s;
+    
+} 
+.imgm .img3{
+    position: absolute;
+    width: 100%;
+    height: 600px;
+    animation-delay: 4s;
+    
+} 
+.imgm .img4{
+    position: absolute;
+    width: 100%;
+    height: 600px;
+    animation-delay: 6s;
+} 
+
+@keyframes slideStay{
+    0%{transform: translateX(100%); opacity: 0;z-index: 1;}
+    1%{transform: translateX(0); opacity: 1; z-index: 10;}
+    32%{transform: translateX(0); opacity: 1;z-index: 10;}
+    33%{transform: translateX(-100%);opacity: 0;z-index: 1;}
+    100%{transform: translateX(-100%);opacity: 0;z-index: 1;}
+}
+.content3{
+    margin-top: 50px;
+    float: right;
+    width:750px ;
+    margin-right: 20px;
+    height: 550px;
+    color: aliceblue;
+    background-color: rgb(147, 49, 36);
+    border-radius: 9px;
+}
+.content3 h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-ser;
+    font-style: italic;
+    font-size: 38px;
+    width: 180px;
+    height: 50px;
+    margin:0 auto ;
+    text-align: center;
+    border-style: double;
+    border-width: 3px;
+    border-color: rgb(114, 135, 193);
+    box-shadow: rgb(109, 146, 205);
+
+}
+.content3 p{
+    text-indent: 2em;
+    width: 710px;
+    height: 120px;
+    margin: 0 auto;
+    line-height: 1.8em;
+}
+.content3 ul{
+    margin-left: 20px;
+}
+.content3 li{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    width: 400px;
+    height: 50px;
+}

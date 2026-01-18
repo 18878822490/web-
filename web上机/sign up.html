@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>活动报名表单</title>
+    <link rel="stylesheet" href="../CSS/冬令营报名.css">
+</head>
+<body>
+    <form id="form">
+        <div class="form-container" id="form">
+            <h3>冬令营报名表</h3>
+            <div class="form-row">
+                <label>姓名：</label>
+                <input type="text" placeholder="请填写姓名" required="required">
+            </div>
+            <div class="form-row">
+                <label>学校：</label>
+                <input type="text" value="中南大学" readonly>
+            </div>
+            <div class="form-row">
+                <label>班级：</label>
+                <input type="text" placeholder="例：计算机学院软工2201班" required="required">
+            </div>
+            <div class="form-row">
+                <label>学号：</label>
+                <input type="text" placeholder="选填">
+            </div>
+            <div class="form-row">
+                <label>电话：</label>
+                <input type="tel" placeholder="请填写可用电话号码" required="required">
+            </div>
+            <div class="form-row">
+                <label>邮箱：</label>
+                <input type="email" placeholder="选填">
+            </div>
+            <div class="form-row">
+                <label>性别：</label>
+                <div class="radio-group">
+                    <input type="radio" name="gender" id="male" checked>男
+                    <input type="radio" name="gender" id="female">女
+                </div>
+            </div>
+            <div class="form-row">
+                <label>报名项目：</label>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="camp" name="project">野外露营
+                
+                    <input type="checkbox" id="ski" name="project">户外滑雪
+                    
+                    <input type="checkbox" id="culture" name="project">非遗火龙
+                    
+                </div>
+            </div>
+            <div class="form-row">
+                <label>支付方式：</label>
+                    <select name="pay_option">
+                        <option value="alipay">支付宝</option>
+                        <option value="wx">微信</option>
+                        <option value="bank">银联</option>
+                    </select>
+            </div>
+            <label style="margin-left: 90px; display: block; margin-top: 10px;" id="textarea">留言：</label>
+            <textarea required="required"></textarea>
+            <div class="form-row" style="margin-top: 10px;">
+                <label>截止日期：</label>
+                <span>2025/12/30前提交</span>
+                <input type="date" style="margin-left: 10px;" max="2025-12-30">
+            </div>
+            <div class="btn-group">
+                <button type="reset" class="btn-reset">重置</button>
+                <button type="submit" id="btn-submit">提交</button>
+                <button type="back" id="btn-back">返回</button>
+            </div>
+        </div>
+    </form>
+    <script>
+        const btnBack=document.getElementById('btn-back');
+        btnBack.addEventListener('click',function(){
+            if(history.length>1)
+        {
+            history.back();
+        }
+        else{
+            alert('没有上一页记录');
+        }
+        });
+
+        const form=document.getElementById('form');
+       const btnSubmit=document.getElementById("btn-submit");
+       form.addEventListener('submit',function(e){
+        e.preventDefault();//阻止默认提交行为
+        const inputs=form.querySelectorAll('input[required]','textarea[required]');
+        let isEmpty=false;
+        inputs.forEach(input=>{
+            if(input.value.trim()==' '){
+                alert('该项不能为空！');
+                input.focus();
+                isEmpty=true;
+                return;
+            }
+            if(!isEmpty)
+                    btnSubmit.onclick=function()
+                {
+                alert("报名成功！");
+                }
+                })
+       });
+    </script>
+</body>
+</html>

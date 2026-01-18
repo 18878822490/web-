@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>冬令营</title>
+    <link rel="stylesheet" href="../CSS/冬令营活动概要.css">
+    <link rel="stylesheet" href="../CSS/野外露营.css">
+    <link rel="stylesheet" href="../CSS/户外滑雪.css">
+    <link rel="stylesheet" href="../CSS/非遗火龙.css">
+</head>
+<body>
+    <div class="header" id="header">
+        <div class="boss">
+            <h1>钱氏农庄冬令营</h1>
+        </div>
+        <div class="item" id="nav-list">
+            <a data-floor="content">活动概要</a>
+            <a data-floor="content1">野外露营</a>
+            <a data-floor="content2">户外滑雪</a>
+            <a data-floor="content3">非遗火龙</a>
+            <a href="../HTML/sign up.html">活动报名</a>
+        </div>
+    </div>
+    <script>
+        window.onload=function(){
+            var elNavList=document.getElementById('nav-list');
+            elNavList.addEventListener('click',function(e){
+                var floor=e.target.getAttribute('data-floor');
+                if(!floor)
+                    return;
+                var clickEl=document.getElementById(floor);
+                if(clickEl)
+            {
+                clickEl.scrollIntoView({
+                    behavior:'smooth',
+                    block:'start'
+                });
+            }
+                console.log(clickEl.offsetTop);
+                document.documentElement.scrollTop=clickEl.offsetTop;
+            },false)
+        }
+    </script>
+    <script>
+        var header = document.getElementById('header');
+        let lastScrollTop = 0;
+        if (header) {
+            window.addEventListener('scroll', function () {
+                const scrollTop = window.pageYOffset || document.documentElement.scrollTop; // 兼容写法
+                if (scrollTop > lastScrollTop && scrollTop > 100) {
+                    header.classList.add('hide');
+                } else {
+                    header.classList.remove('hide');
+                }
+                lastScrollTop = scrollTop;
+            });
+        }
+    </script>
+    <div class="carousel" id="carousel">
+        <div class="carousel-track">
+            <div class="carousel-item">
+            <img src="../image/户外野餐.jpg" alt="户外野餐">
+            </div>
+            <div class="carousel-item"><img src="../image/滑雪.jpg" alt="滑雪"></div>
+            <div class="carousel-item"><img src="../image/非遗火龙.jpg" alt="非遗火龙"></div>
+        </div>
+
+        <button class="carousel-btn prev" aria-label="上一张"> ‹ </button>
+        <button class="carousel-btn next" aria-label="下一张"> › </button>
+
+        <div class="carousel-dots" aria-hidden="false"></div>
+    </div>
+    <div class="content" id="content">
+        <h2>活动介绍</h2>
+        <p style="margin-bottom: 40px;">凛冬乡野藏惊喜，钱氏农庄冬日专属研学营温情启幕，以野外露营、户外滑雪、非遗火龙制作为核心，串联自然探索与文化体验，让冬日时光兼具野趣与深度，解锁不一样的暖冬旅程。</p>
+        <p style="border-style: dotted;">一、野外露营：栖于乡野，枕星而眠
+           <div>遁入农庄原生田园秘境，开启沉浸式野外露营体验。营地毗邻自然肌理，避开城市喧嚣，白日可揽冬日澄澈天光，看霜染草木、风拂田垄，呼吸清冽鲜氧；夜幕降临后围坐营地，伴星光与晚风闲谈，参与篝火互动、户外趣玩小游戏，卸下浮躁惬意放松。农庄配备保暖露营装备与安全保障，搭配现做的热乎农家小食与暖心热饮，兼顾舒适与安心，让每一位营员沉浸式感受乡野冬夜的静谧与热闹，收获独特的户外住宿体验。</div>
+        </p>
+        <p style="border-style: dotted;">二、户外滑雪：驰骋雪间，畅享动感
+            <div>依托农庄周边优质雪场资源，打造专属户外滑雪体验区，适配不同年龄段与滑雪基础人群。专业教练全程陪同指导，从基础站姿、滑行技巧到安全防护，耐心教学循序渐进，新手也能轻松上手；熟练者可自由驰骋雪道，感受风从耳畔掠过的畅快，在皑皑白雪中释放活力、肆意欢笑。雪场配套完善防护装备，全程把控安全细节，让营员在拥抱冬日冰雪的同时，尽情享受运动乐趣，定格热血满满的暖冬记忆。</div>
+        </p>
+        <p style="border-style: dotted;">三、非遗火龙制作：传承民俗，指尖造物
+            <div>深度链接传统民俗文化，开设非遗火龙手工制作课程，邀请非遗传承人现场授课。营员将亲手参与火龙框架搭建、彩纸粘贴、装饰点缀等环节，在动手实践中了解火龙非遗的起源与文化内涵，感知传统手工艺的匠心与温度。制作完成后，将参与特色火龙展示互动，沉浸式感受非遗民俗的热闹氛围，既解锁手工技能，又传承传统文化，让冬日体验更具意义与深度。</div>
+        </p>
+        <p>
+            此外，营地同步搭配冬日农耕体验、暖冬食补制作等特色活动，全维度串联自然探索、运动乐趣与文化传承。农庄严选自产新鲜食材，每日供应热乎地道的农家暖食，配备贴心服务与完善保障，无论是亲子同行、研学团队还是好友结伴，都能在这场冬日营期中，邂逅乡野暖趣，收获欢乐与成长。
+        </p>
+    </div>
+    <div style="overflow: hidden;margin-bottom: 30px;" id="content1">
+        <div class="title">
+            <h3>野外露营</h3>
+        </div>
+        <div class="img">
+            <img class="img1" src="../image/户外野餐2.jpg" alt="">
+            <img class="img2" src="../image/露营3.jpg" alt="">
+            <img class="img3" src="../image/露营4.jpg" alt="">
+            <img class="img4" src="../image/露营5.jpg" alt="">
+        </div>
+        <div class="content1">
+            <h3>野外露营</h3>
+            <ul>
+                <li>时间：1月26日-1月28日共三晚</li>
+                <li>地点：钱氏农庄森林</li>
+                <li>内容：围炉夜话、烧烤、篝火晚会、观星</li>
+                <li>人数：12人</li>
+                <li>费用：成年人460/人 小孩320/人</li>
+            </ul>
+            <p>野外露营的乐趣，在于能彻底脱离城市的喧嚣，沉浸式扎进自然里——白天踩着草地、听着溪流徒步，和亲友一起搭帐篷、生火煮简单的餐食，感受风里的草木香；到了夜晚，抬头是没被灯光盖住的满片星空，围坐在营火旁聊天，不用被电子设备和琐事打扰，只专注于当下的松弛。这种既解锁了生火、搭帐这些野趣体验，又能在简单的协作里拉近和身边人的距离，还能在独处时享受专属自然角落的自在，不管是治愈身心，还是收获突破小挑战的成就感，都是日常里难寻的珍贵体验。</p>
+        </div>
+    </div>
+    <div style="overflow: hidden;margin-bottom: 30px;" id="content2">
+        <div class="title">
+            <h3>野外露营</h3>
+        </div>
+        <div class="imgr">
+            <img class="img1" src="../image/滑雪1.jpg" alt="">
+            <img class="img2" src="../image/滑雪2.jpg" alt="">
+            <img class="img3" src="../image/滑雪3.jpg" alt="">
+            <img class="img4" src="../image/滑雪4.jpg" alt="">
+            <img class="img5" src="../image/滑雪5.jpg" alt="">
+            <img class="img6" src="../image/滑雪6.jpg" alt="">
+            <img class="img7" src="../image/滑雪7.jpg" alt="">
+            <img class="img8" src="../image/滑雪8.jpg" alt="">
+        </div>
+        <div class="content2">
+            <h3>户外滑雪</h3>
+            <ul>
+                <li>时间：1月26日-1月28日</li>
+                <li>地点：钱氏农庄滑雪场</li>
+                <li>内容：滑雪</li>
+                <li>人数：16人</li>
+                <li>费用：成年人240/人 小孩180/人</li>
+            </ul>
+            <p>滑雪的乐趣在于沉浸冰雪世界，脚踩雪板驰骋雪道，风掠耳畔时的速度感与控板转弯的掌控感交织，刺激又畅快；从初级道稳扎稳打找平衡，到进阶突破新动作，每一次进步都满是成就感，即便不慎摔在软雪上，也满是轻松笑闹。雪场洁白辽阔，阳光洒落时满目澄澈，滑累后与亲友围坐取暖畅谈，在冷意与暖意的碰撞中享受专属热闹，既能释放活力、挑战自我，又能拥抱纯粹雪景与惬意时光，藏着独一份的鲜活与治愈。</p>
+        </div>
+    </div>
+    <div style="overflow: hidden;margin-bottom: 30px;" id="content3">
+        <div class="title">
+            <h3>非遗火龙</h3>
+        </div>
+        <div class="imgm">
+            <img class="img1" src="../image/非遗火龙2.jpg" alt="">
+            <img class="img2" src="../image/非遗火龙3.jpg" alt="">
+            <img class="img3" src="../image/非遗火龙4.jpg" alt="">
+            <img class="img4" src="../image/非遗火龙5.jpg" alt="">
+        </div>
+        <div class="content3">
+            <h3>非遗火龙</h3>
+            <ul>
+                <li>时间：1月29日-1月30日晚上</li>
+                <li>地点：钱氏农庄活动广场</li>
+                <li>内容：观看非遗火龙表演</li>
+                <li>人数：50人</li>
+                <li>费用：成年人160/人 小孩80/人</li>
+            </ul>
+            <p>非遗火龙是极具烟火气与文化底蕴的传统民俗，夜幕下龙身缀满灯火，伴随锣鼓喧天穿梭游走，火光摇曳间尽显灵动磅礴。舞者身着彩衣默契配合，龙身腾挪翻转、蜿蜒盘旋，时而昂首冲天，时而俯身游弋，炽热火花飞溅与璀璨灯火交织，氛围感拉满。它承载着祈福纳祥的美好寓意，兼具视觉震撼与互动乐趣，既是世代传承的技艺瑰宝，也是凝聚乡情、传递热闹喜庆的文化盛宴，让人体会传统民俗的鲜活生命力与独特魅力。</p>
+        </div>
+        <div class="banner">
+                <div>
+                    <div id="banner" class="gp" data-text=" 钱氏农庄冬令营火热上映报名中！！！">
+                        欢迎来到钱氏农庄
+                    </div>
+                </div>
+            </div>
+        <div>
+    </div>
+</body>
+<script>
+    document.addEventListener('DOMContentLoaded',function(){
+        var skipToForm=document.getElementById('banner');
+        if(skipToForm){
+            skipToForm.addEventListener("click",function(e){
+                e.preventDefault();
+                window.location.href="sign up.html";
+            });
+        }
+    });
+
+(function () {
+    const carousel = document.getElementById('carousel');
+    if (!carousel) return;
+
+    const track = carousel.querySelector('.carousel-track');
+    const items = Array.from(track.children);
+    const prevBtn = carousel.querySelector('.prev');
+    const nextBtn = carousel.querySelector('.next');
+    const dotsContainer = carousel.querySelector('.carousel-dots');
+    const AUTO_INTERVAL = 3000; // 自动切换间隔(ms)，可修改
+
+    // 克隆首尾实现无缝循环
+    const firstClone = items[0].cloneNode(true);
+    const lastClone = items[items.length - 1].cloneNode(true);
+    firstClone.classList.add('clone');
+    lastClone.classList.add('clone');
+    track.appendChild(firstClone);
+    track.insertBefore(lastClone, track.firstChild);
+
+    let slides = Array.from(track.children);
+    let index = 1; // 从真实第一张（在克隆后为索引1）开始
+    let slideWidth = carousel.clientWidth;
+    let isMoving = false;
+    let autoTimer = null;
+
+    // 初始化位置
+    function setPosition() {
+        slideWidth = carousel.clientWidth;
+        track.style.transition = 'none';
+        track.style.transform = `translateX(${-slideWidth * index}px)`;
+        // 强制回流以应用无过渡位置
+        void track.offsetWidth;
+        track.style.transition = '';
+    }
+    setPosition();
+
+    // 生成指示点
+    const realCount = items.length;
+    for (let i = 0; i < realCount; i++) {
+        const btn = document.createElement('button');
+        if (i === 0) btn.classList.add('active');
+        btn.dataset.index = i + 1; // 对应 slides 索引（考虑克隆）
+        dotsContainer.appendChild(btn);
+    }
+    const dots = Array.from(dotsContainer.children);
+
+    function updateDots() {
+        const realIndex = (index - 1 + realCount) % realCount; // 0-based
+        dots.forEach((d, i) => d.classList.toggle('active', i === realIndex));
+    }
+
+    function moveTo(idx, withTransition = true) {
+        if (isMoving) return;
+        isMoving = true;
+        if (!withTransition) track.style.transition = 'none';
+        else track.style.transition = '';
+        index = idx;
+        track.style.transform = `translateX(${-slideWidth * index}px)`;
+    }
+
+    track.addEventListener('transitionend', () => {
+        isMoving = false;
+        // 如果到达克隆节点，立即跳到真实节点（无过渡）
+        if (slides[index].classList.contains('clone')) {
+            if (index === 0) { // 跳到真实最后一张
+                index = slides.length - 2;
+            } else if (index === slides.length - 1) { // 跳到真实第一张
+                index = 1;
+            }
+            track.style.transition = 'none';
+            track.style.transform = `translateX(${-slideWidth * index}px)`;
+            // 强制回流再恢复过渡
+            void track.offsetWidth;
+            track.style.transition = '';
+        }
+        updateDots();
+    });
+
+    function next() {
+        if (isMoving) return;
+        moveTo(index + 1);
+    }
+    function prev() {
+        if (isMoving) return;
+        moveTo(index - 1);
+    }
+
+    nextBtn.addEventListener('click', next);
+    prevBtn.addEventListener('click', prev);
+
+    // 点按切换
+    dots.forEach((d, i) => {
+        d.addEventListener('click', () => {
+            const targetIndex = i + 1; // 考虑克隆
+            moveTo(targetIndex);
+        });
+    });
+
+    // 自动播放
+    function startAuto() {
+        stopAuto();
+        autoTimer = setInterval(() => {
+            next();
+        }, AUTO_INTERVAL);
+    }
+    function stopAuto() {
+        if (autoTimer) { clearInterval(autoTimer); autoTimer = null; }
+    }
+
+    carousel.addEventListener('mouseenter', stopAuto);
+    carousel.addEventListener('mouseleave', startAuto);
+
+    // 支持窗口变化
+    window.addEventListener('resize', () => {
+        setPosition();
+    });
+
+    // 支持触摸滑动（移动端）
+    let startX = 0, deltaX = 0, isTouch = false;
+    track.addEventListener('touchstart', (e) => {
+        stopAuto();
+        isTouch = true;
+        startX = e.touches[0].clientX;
+    }, {passive: true});
+    track.addEventListener('touchmove', (e) => {
+        if (!isTouch) return;
+        deltaX = e.touches[0].clientX - startX;
+        track.style.transition = 'none';
+        track.style.transform = `translateX(${-slideWidth * index + deltaX}px)`;
+    }, {passive: true});
+    track.addEventListener('touchend', () => {
+        isTouch = false;
+        track.style.transition = '';
+        if (Math.abs(deltaX) > slideWidth * 0.15) {
+            if (deltaX > 0) prev();
+            else next();
+        } else {
+            moveTo(index); // 回退
+        }
+        deltaX = 0;
+        startAuto();
+    });
+
+    // 初始化并开始自动
+    slides = Array.from(track.children); // 更新 slides 列表
+    setPosition();
+    updateDots();
+    startAuto();
+})();
+</script>
+
+</html>

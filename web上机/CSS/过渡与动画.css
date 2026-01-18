@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+     display: flex;
+    flex-direction: row;
+
+}
+.div1{
+    width: 200px;
+    height: 200px;
+    margin-right: 10px;
+    border:5px solid #215496 ;
+}
+.div2{
+    
+    width: 200px;
+    height: 200px;
+    margin-right: 10px;
+    border:5px dotted #215496 ; 
+}
+.div3{
+   
+    width: 200px;
+    height: 200px;
+    margin-right: 10px;
+    border:5px dashed #215496 ;
+}
+body{
+    background-image: url(../image/20161001173030_WkcAP.jpeg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+/*彩虹制作：1.多个边框叠加
+2.边框阴影制作

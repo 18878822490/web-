@@ -1,0 +1,260 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* 基础响应式容器 */
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+html{
+    scroll-behavior: smooth;
+}
+.header{
+    top: 0;
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    height: 74px;
+    background-color: rgba(63, 65, 66, 0.7) ;
+    overflow: hidden;
+    position: fixed;
+    z-index: 999999;
+    transition: transform 0.3s ease-in-out;
+}
+.header.hide{
+    transform: translateY(-100%);
+    opacity: 0;
+}
+.boss{
+    float: left;
+    color: #f8f9fa;
+    margin: 0 auto;
+    padding-left: 0;
+}
+.boss h1 {
+    margin-top: 18px;
+    font-size: 25px
+}
+.item{
+    float: right;
+    width: auto;
+    height: 74px;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+    gap: 0.5em;
+}
+.item a{
+    width: auto;
+    min-width: 50px;
+    margin-right: 0.5em;
+    height: 25px;
+    text-decoration: none;
+    color:#fcfcfc;
+    font-size: 16px;
+    white-space: nowrap;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.item a:last-child{
+    margin-right: 0px;
+}
+.item a:hover{
+    border-bottom: 4px solid #086492;
+    transition: border-bottom 0.3s ease 0s  ;
+}
+.banner {
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+}
+.banner > div {
+    width: 100%;
+    max-width: 1215px;
+    display: flex;
+    justify-content: center;
+}
+.gp {
+    position: relative;
+    width: 100%;
+    max-width: 1215px;
+    height: 180px;
+    padding: 0 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: linear-gradient(135deg, #65aae3 0%, #13b8b0 100%);
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+    text-align: center;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 20px 60px rgba(254, 253, 253, 0.3);
+    transition: all 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+.gp::before {
+    content: attr(data-text);
+    position: absolute;
+    left: -100%;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(90deg, rgba(146, 191, 231, 0.95) 0%, rgba(20, 150, 225, 0.9) 100%);
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    padding: 0 50px;
+    text-align: center;
+    transition: left 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    z-index: 10;
+}
+
+.gp:hover::before {
+    left: 0;
+}
+.carousel {
+    width: 100%;
+    max-width: 1100px; /* 可修改宽度 */
+    margin: 100px auto 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    background: #fff;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.5s ease;
+    will-change: transform;
+
+}
+
+.carousel-item {
+    min-width: 100%;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.carousel-item img {
+    width: 80%;
+    height: 600px;
+    object-fit: cover; 
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255,255,255,0.85);
+    color: #ff1493;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+.carousel-btn:hover { background: rgba(255,255,255,1); }
+
+.carousel-btn.prev { left: 12px; }
+.carousel-btn.next { right: 12px; }
+
+/* 指示点 */
+.carousel-dots {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+}
+.carousel-dots button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255,255,255,0.6);
+    cursor: pointer;
+    padding: 0;
+    transition: transform 0.18s, background 0.18s;
+}
+.carousel-dots button.active {
+    background: #ff1493;
+    transform: scale(1.2);
+}
+
+/* 悬停时暂停自动播放时的视觉（可选） */
+.carousel:hover .carousel-btn { opacity: 1; }
+.content {
+    margin: 40px auto;
+    width: 100%;
+    max-width: 1240px;
+    min-height: 800px;
+    background-color: #b8afaf;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 20px;
+}
+.content h2{
+    min-height: 100px;
+    margin: 10px 0;
+    font-style: italic;
+    text-align: center;
+    font-size: clamp(32px, 6vw, 70px);
+    padding: 20px 0;
+}
+.content p{
+    min-height: 28px;
+    padding: 0 20px;
+    text-indent: 2em;
+    font-size: clamp(14px, 2vw, 18px);
+    margin: 20px 0;
+    line-height: 1.8;
+}
+.content div{
+    min-height: 55px;
+    line-height: 2em;
+    padding: 0 20px;
+    font-size: clamp(14px, 2vw, 18px);
+    margin: 20px 0;
+    text-indent: 2em;
+}
+.title{
+    background-color: #9fccfd;
+    width: 100%;
+    height: 60px;
+    font-size: 30px;
+    color: #123a6a;
+    border-radius: 6px;
+}
